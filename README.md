@@ -15,6 +15,13 @@ This project explores asteroid and Near-Earth Object information through a Power
 ## How to View
 1. Download the `.pbix` file from this repository.
 2. Open it in Microsoft Power BI Desktop.
+3. ## Power BI Dashboard
+
+[Download Asteroid & NEO Dashboard (.pbix)](https://drive.google.com/file/d/1zUJlGRUAlqLeM3iaWdc4NvVWzWAglG7y/view?usp=sharing)
+
+## Dashboard Preview
+
+![Asteroid & NEO Dashboard](Dashboard.png)
 
 ## Author
 Aggarapu Naga Vyshnavi
